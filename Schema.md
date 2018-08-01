@@ -1,4 +1,4 @@
-Users
+**Users**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -6,11 +6,12 @@ Users
 | username/name | string | not null, unique, indexed |
 | email | string | not null, unique, indexed |
 | password digest | string | not null |
+image url | string | 
 | session token | string | not null, unique, indexed |
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
-Products
+**Products**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -18,26 +19,42 @@ Products
 | seller id | integer | not null, foreign key |
 | name | string | not null |
 price | integer | not null
-| description | text |  |
+| description | text | not null |
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
-Reviews
+Seller_id references users
+
+**Product Images**
+
+| Column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| product id | integer | not null, foreign key |
+image url | string | not null, indexed, unique
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
+product_id references products
+
+**Reviews**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | author id | integer | not null, foreign key |
 | product id | integer | not null, foreign key |
-| body | text| not null |
+| body | text | not null |
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
 author_id references users
+
 product_id references products
+
 index on [:author_id , :product_id], unique: true
 
-Favorites
+**Favorites**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
