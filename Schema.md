@@ -54,6 +54,8 @@ product_id references products
 
 index on [:author_id , :product_id], unique: true
 
+Extra:------
+
 **Favorites**
 
 | Column name | data type | details |
@@ -64,4 +66,4 @@ index on [:author_id , :product_id], unique: true
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
-index on [:user_id, :product_id], unique: true
+index on [:user_id, :product_id], unique
