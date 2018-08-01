@@ -19,6 +19,7 @@ image url | string |
 | seller id | integer | not null, foreign key |
 | name | string | not null |
 price | integer | not null
+available|integer|not null
 | description | text | not null |
 | created at | datetime | not null |
 | updated at | datetime | not null |
