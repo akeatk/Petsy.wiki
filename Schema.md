@@ -38,6 +38,18 @@ Seller_id references users
 
 product_id references products
 
+**Shopping Cart**
+
+| Column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| user id | integer | not null, foreign key |
+| product id | integer | not null, foreign key |
+quantity|integer|not null
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
+
 **Reviews**
 
 | Column name | data type | details |
