@@ -49,6 +49,12 @@ quantity|integer|not null
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
+user_id references users
+
+product_id references products
+
+index on [:author_id , :product_id], unique: true
+
 
 **Reviews**
 
