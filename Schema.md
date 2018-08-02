@@ -53,7 +53,7 @@ user_id references users
 
 product_id references products
 
-index on [:author_id , :product_id], unique: true
+index on [:user_id , :product_id], unique: true
 
 
 **Reviews**
