@@ -6,7 +6,7 @@
 | username/name | string | not null, unique, indexed |
 | email | string | not null, unique, indexed |
 | password digest | string | not null |
-image url | string | 
+image url | string | not null
 | session token | string | not null, unique, indexed |
 | created at | datetime | not null |
 | updated at | datetime | not null |
