@@ -32,7 +32,7 @@ Seller_id references users
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | product id | integer | not null, foreign key |
-image url | string | not null, indexed, unique
+|image url | string | not null, indexed, unique |
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
