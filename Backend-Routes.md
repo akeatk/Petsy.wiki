@@ -17,7 +17,7 @@ get|api/items|gets shop's items
 get|api/items/:item_id|gets specific item
 **shop**
 post|api/shops|create a new shop
-get|api/shops|gets shops based on items
+get|api/shops|gets shops based on items or shops owned by user
 get|api/shops/:shop_id|get info from specific shop
 patch|api/shops/:shop_id|edit shop's fields
 **reviews**
