@@ -76,6 +76,7 @@ index on [:author_id , :product_id], unique: true
 Extra:------
 
 **Categories**
+
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
