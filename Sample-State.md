@@ -9,7 +9,7 @@
       },
       2: {
         username: "name1",
-        email: "e@mail.com",
+        email: "e2@mail.com",
         img_id: 2
       }
     },
@@ -23,7 +23,7 @@
     },
     shop: {
       name:"shop1",
-      owner:'name',
+      owner_id:2,
       created_at: "~",
       
     },
