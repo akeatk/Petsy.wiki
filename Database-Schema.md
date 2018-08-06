@@ -1,4 +1,4 @@
-**Users**
+**`users`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -14,9 +14,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`img_id`  references images
+`img_id`  references `images`
 
-**Shops**
+**`shops`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -32,11 +32,11 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`owner_id` references users
+`owner_id` references `users`
 
-`img_id`, `banner_id`, and `about_id`  reference images
+`img_id`, `banner_id`, and `about_id`  reference `images`
 
-**Items**
+**`items`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -51,7 +51,7 @@ num_scores|integer|not null
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`shop_id` references shops
+`shop_id` references `shops`
 
 **Item_images**
 
@@ -61,11 +61,11 @@ num_scores|integer|not null
 | `item_id` | integer | not null, foreign key |
 |`image_id` | integer|not null, foreign key
 
-`item_id` references items
+`item_id` references `items`
 
-`image_id` references images
+`image_id` references `images`
 
-**Cart_Items**
+**`cart_items`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -77,11 +77,11 @@ num_scores|integer|not null
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`user_id` references users
+`user_id` references `users`
 
-`item_id` references items
+`item_id` references `items`
 
-**Reviews**
+**`reviews`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -93,13 +93,13 @@ num_scores|integer|not null
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`user_id` references users
+`user_id` references `users`
 
-`item_id` references items
+`item_id` references `items`
 
 index on `[:item_id, :user_id], unique: true`
 
-**images**
+**`images`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
