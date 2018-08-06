@@ -3,6 +3,7 @@
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
+username|string|not null, unique, indexed
 | first_name | string |
 | last_name | string |
 | email | string | not null, unique, indexed |
