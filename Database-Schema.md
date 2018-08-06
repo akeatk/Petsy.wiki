@@ -3,108 +3,94 @@
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| username/name | string | not null, unique, indexed |
+| first_name | string | not null |
+| last_name | string | not null |
 | email | string | not null, unique, indexed |
-| password digest | string | not null |
-image_url | string | not null
+| password_digest | string | not null |
+img_id|integer|not null
+| about|text|not null|
 | session_token | string | not null, unique, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-**Products**
+img_id  references images
+
+**Shops**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| seller_id | integer | not null, foreign key |
+| name | string | not null, unique, indexed |
+| owner_id | integer | not null |
+img_id|integer|not null
+banner_id|integer|
+about_id|integer|
+about|text|not null
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+owner_id references users
+img_id, banner_id, and about_id  reference images
+
+**Items**
+
+| Column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| shop_id | integer | not null, foreign key |
 | name | string | not null |
 price | integer | not null
-available|integer|not null
+quantity|integer|not null
 | description | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-seller_id references users
+shop_id references shops
 
-**Product_Images**
+**Item_images**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| product_id | integer | not null, foreign key |
-|image_url | string | not null, indexed, unique |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| item_id | integer | not null, foreign key |
+|image_id | string | not null, indexed, unique |
 
-product_id references products
+item_id references products
+image_id references items
 
 **Cart_Items**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| user id | integer | not null, foreign key |
-| product id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| item_id | integer | not null, foreign key |
 quantity|integer|not null
+bought|boolean|not null
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 user_id references users
-
-product_id references products
-
-index on [:user_id , :product_id], unique: true
-
+item_id references items
 
 **Reviews**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| author_id | integer | not null, foreign key |
-| product_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| item_id | integer | not null, foreign key |
 | body | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-author_id references users
+user_id references users
+item_id references items
+index on [:item_id , :user_id], unique: true
 
-product_id references products
-
-index on [:author_id , :product_id], unique: true
-
-------------------------
-Extra:
-
-**Categories**
+**images**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-name|string|not null, unique
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-**Category_Link**
-
-| Column name | data type | details |
-| ----------- | --------- | ------- |
-| id | integer | not null, primary key |
-| category_id | integer | not null, foreign key |
-| product_id | integer | not null, foreign key |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-index on [:category_id, :product_id], unique
-
-**Favorites**
-
-| Column name | data type | details |
-| ----------- | --------- | ------- |
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
-| product_id | integer | not null, foreign key |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-index on [:user_id, :product_id], unique
+| url | string | not null |
