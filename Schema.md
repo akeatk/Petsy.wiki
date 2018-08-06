@@ -73,7 +73,8 @@ product_id references products
 
 index on [:author_id , :product_id], unique: true
 
-Extra:------
+------------------------
+Extra:
 
 **Categories**
 
