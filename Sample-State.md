@@ -22,10 +22,11 @@
       }
     },
     shop: {
-      name:"shop1",
-      owner_id:2,
-      created_at: "~",
-      
+      1:{
+        name:"shop1",
+        owner_id:2,
+        created_at: "~"
+      },
     },
     reviews:{
       1:{
