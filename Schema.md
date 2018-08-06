@@ -19,7 +19,7 @@ image_url | string | not null
 | seller_id | integer | not null, foreign key |
 | name | string | not null |
 price | integer | not null
-available|integer|not null, integer >= 0
+available|integer|not null
 | description | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -45,7 +45,7 @@ product_id references products
 | id | integer | not null, primary key |
 | user id | integer | not null, foreign key |
 | product id | integer | not null, foreign key |
-quantity|integer|not null, integer >= 0
+quantity|integer|not null
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
