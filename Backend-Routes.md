@@ -8,6 +8,7 @@ get|/|StaticPagesController#root
 **users**
 post|/api/users|create an account
 get|/api/users|gets owner of shop, logged in user, and review writers
+get|/api/users/:user_id|gets info on specific user
 **session**
 post|/api/session|log in
 delete|/api/session|log out
