@@ -75,6 +75,26 @@ index on [:author_id , :product_id], unique: true
 
 Extra:------
 
+**Categories**
+| Column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+name|string|not null, unique
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+**Category_Link**
+
+| Column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| category_id | integer | not null, foreign key |
+| product_id | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+index on [:category_id, :product_id], unique
+
 **Favorites**
 
 | Column name | data type | details |
