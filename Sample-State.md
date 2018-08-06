@@ -15,7 +15,7 @@
     },
     items: {
       1:{
-        id: 1,
+        shop_id: 1,
         name: "product one",
         price: 10000,
         img_ids: [3,4,5]
@@ -27,14 +27,6 @@
       created_at: "~",
       
     },
-    selected_item:{
-      id:3,
-      name: 'product 3',
-      price: 1200,
-      quantity: 120,
-      description: 'super product',
-      img_ids: [6,7,8]
-    }
     reviews:{
       1:{
         user_id: 1,
