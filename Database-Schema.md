@@ -91,7 +91,7 @@ user_id references users
 
 item_id references items
 
-index on [:item_id , :user_id], unique: true
+index on [:item_id, :user_id], unique: true
 
 **images**
 
