@@ -22,6 +22,7 @@ img_id  references images
 | id | integer | not null, primary key |
 | name | string | not null, unique, indexed |
 | owner_id | integer | not null, foreign key |
+location|string|
 img_id|integer|not null, foreign key
 banner_id|integer|foreign key
 about_id|integer|foreign key
