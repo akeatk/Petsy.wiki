@@ -1,19 +1,22 @@
-- [ ] Account (users)
+- [ ] Account
   - [ ] creation
   - [ ] login
   - [ ] demo login
 
-- [ ] Product listing (products)
+- [ ] Item listing
   - [ ] creation
   - [ ] sold out
   - [ ] deletion
 
-- [ ] Shopping Cart (cart_items)
-  - [ ] add product to shopping cart
+- [ ] Shopping Cart
+  - [ ] add item to shopping cart
+  - [ ] remove item
+  - [ ] check out items in shopping cart
 
 - [ ] Reviews
   - [ ] Creation
-  - [ ] Verify product purchase(?)
+    - [ ] Verify product purchase(?)
+  - [ ] Edit review
 
 - [ ] Search
   - [ ] by product name
