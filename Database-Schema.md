@@ -21,15 +21,16 @@ img_id  references images
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | name | string | not null, unique, indexed |
-| owner_id | integer | not null |
-img_id|integer|not null
-banner_id|integer|
-about_id|integer|
+| owner_id | integer | not null, foreign key |
+img_id|integer|not null, foreign key
+banner_id|integer|foreign key
+about_id|integer|foreign key
 about|text|not null
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 owner_id references users
+
 img_id, banner_id, and about_id  reference images
 
 **Items**
@@ -53,10 +54,11 @@ shop_id references shops
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | item_id | integer | not null, foreign key |
-|image_id | string | not null, indexed, unique |
+|image_id | integer|not null, foreign key
 
-item_id references products
-image_id references items
+item_id references items
+
+image_id references images
 
 **Cart_Items**
 
@@ -71,6 +73,7 @@ bought|boolean|not null
 | updated_at | datetime | not null |
 
 user_id references users
+
 item_id references items
 
 **Reviews**
@@ -85,7 +88,9 @@ item_id references items
 | updated_at | datetime | not null |
 
 user_id references users
+
 item_id references items
+
 index on [:item_id , :user_id], unique: true
 
 **images**
