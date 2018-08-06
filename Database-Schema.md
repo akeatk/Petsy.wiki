@@ -25,7 +25,8 @@ img_id  references images
 img_id|integer|not null, foreign key
 banner_id|integer|foreign key
 about_id|integer|foreign key
-about|text|not null
+description|string|
+about|text|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
