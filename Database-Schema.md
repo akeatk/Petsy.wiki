@@ -45,6 +45,8 @@ img_id, banner_id, and about_id  reference images
 price | integer | not null
 quantity|integer|not null
 | description | text | not null |
+score|integer|not null|
+num_scores|integer|not null
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
