@@ -85,6 +85,7 @@ item_id references items
 | user_id | integer | not null, foreign key |
 | item_id | integer | not null, foreign key |
 | body | text | not null |
+score|integer|not null
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
