@@ -6,39 +6,39 @@
 | username/name | string | not null, unique, indexed |
 | email | string | not null, unique, indexed |
 | password digest | string | not null |
-image url | string | not null
-| session token | string | not null, unique, indexed |
-| created at | datetime | not null |
-| updated at | datetime | not null |
+image_url | string | not null
+| session_token | string | not null, unique, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 **Products**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| seller id | integer | not null, foreign key |
+| seller_id | integer | not null, foreign key |
 | name | string | not null |
 price | integer | not null
 available|integer|not null
 | description | text | not null |
-| created at | datetime | not null |
-| updated at | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
-Seller_id references users
+seller_id references users
 
-**Product Images**
+**Product_Images**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| product id | integer | not null, foreign key |
-|image url | string | not null, indexed, unique |
-| created at | datetime | not null |
-| updated at | datetime | not null |
+| product_id | integer | not null, foreign key |
+|image_url | string | not null, indexed, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 product_id references products
 
-**Shopping Cart**
+**Cart_Items**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
@@ -46,8 +46,8 @@ product_id references products
 | user id | integer | not null, foreign key |
 | product id | integer | not null, foreign key |
 quantity|integer|not null
-| created at | datetime | not null |
-| updated at | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 user_id references users
 
@@ -61,11 +61,11 @@ index on [:user_id , :product_id], unique: true
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| author id | integer | not null, foreign key |
-| product id | integer | not null, foreign key |
+| author_id | integer | not null, foreign key |
+| product_id | integer | not null, foreign key |
 | body | text | not null |
-| created at | datetime | not null |
-| updated at | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 author_id references users
 
@@ -80,9 +80,9 @@ Extra:------
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| user id | integer | not null, foreign key |
-| product id | integer | not null, foreign key |
-| created at | datetime | not null |
-| updated at | datetime | not null |
+| user_id | integer | not null, foreign key |
+| product_id | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 index on [:user_id, :product_id], unique
