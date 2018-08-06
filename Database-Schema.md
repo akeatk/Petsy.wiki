@@ -98,4 +98,4 @@ index on [:item_id, :user_id], unique: true
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| url | string | not null |
+| url | string | not null, unique |
