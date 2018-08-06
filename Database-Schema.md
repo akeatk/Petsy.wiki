@@ -3,12 +3,12 @@
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| first_name | string | not null |
-| last_name | string | not null |
+| first_name | string |
+| last_name | string |
 | email | string | not null, unique, indexed |
 | password_digest | string | not null |
-img_id|integer|not null
-| about|text|not null|
+img_id|integer|not null, foreign_key
+| about|text|
 | session_token | string | not null, unique, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
