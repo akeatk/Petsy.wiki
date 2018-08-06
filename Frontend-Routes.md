@@ -1,8 +1,8 @@
 * Root
   * App
-  * NavBar
-  * (main component goes here)
-  * Footer
+    * NavBar
+    * (main component goes here)
+    * Footer
 
 ------------------------
 
@@ -12,30 +12,37 @@
 
 ----------------------
 
+* /user/:user_id
+  * UserShow
+
+-------------------
+
 * /shop/:shop_id
-  * ShopComponent
-    * ItemIndex
-      * ItemIndexItem
+  * ShopShow
+  * ItemIndex
+    * ItemIndexItem
  * ReviewIndex
    *ReviewIndexItems
 
 ----------------------
 
-* /shops
+* /create_shop
   * CreateShopComponent
     * CreateItemComponent
 
 ---------------------
 
-* /items/:item_id
+* /item/:item_id
   * ItemShow
   * ShopComponent
     * ItemIndex
       * ItemIndexItem
+  * ReviewIndex
+    *ReviewIndexItem
 
 ----------------------
 
-* /items
+* /create_item
   * CreateItemComponent
 
 ----------------------
