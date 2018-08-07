@@ -3,7 +3,7 @@
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
-`username`|string|not null, unique, indexed
+`username`|string|not null, unique, indexed (etsy sets random strings for newly created users)
 | `first_name` | string |
 | `last_name` | string |
 | `email` | string | not null, unique, indexed |
