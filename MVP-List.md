@@ -1,33 +1,35 @@
-- [ ] Account
-  - [ ] creation
-  - [ ] login
-  - [ ] demo login
+MVP List
+Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
-- [ ] Item listing
-  - [ ] creation
-  - [ ] sold out
-  - [ ] deletion
+# 1. Hosting on Heroku (08/07/2018)
 
-- [ ] Shopping Cart
-  - [ ] add item to shopping cart
-  - [ ] remove item
-  - [ ] check out items in shopping cart
+# 2. New account creation, login, and guest/demo login (08/09/2018, 3 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating reviews, creating a shop)
 
-- [ ] Reviews
-  - [ ] Creation
-    - [ ] Verify product purchase(?)
-  - [ ] Edit review
+# 3. Shop creation and edit (08/10/2018, 1 days)
+* !!! **This part is css heavy and I would only need the name in order to make the store. This part is mostly a form that asks for a language, country, currency, shop type, name, how you'll get paid, billing etc. With just the name, I could move onto item adding/editing/deletion/buying, so the rest can be added later as needed. Not having this would make adding it later complicated** !!!
+* Logged in users can create a shop
+* users can edit their own shop so long as the name isn't the same as another shop's
+* optional:
+  * Create a "timeline"-like form where each step is a point on the timeline
+  * users can view shops through the owner's or a worker's page (and item's page, which will be added later)
+  * You must add an item to the shop before the shop is actually created (searchable)
 
-- [ ] Search
-  - [ ] by product name
-  - [ ] by shop name
+# 4. Item creation, editing, and removal (08/13(12)/2018, 2(3) day)
+* Shop owner/worker create a new item and edit/remove it
 
-- [ ] Production README
+# 5. Review creation, editing, and removal (08/14/2018, 1 day)
+* Logged in users can write one review per item, then edit or delete it afterwards
 
-- [ ] Deployed on Heroku
+# 6. Shopping cart (08/15/2018, 1 day)
+* logged in users can add items to their shopping cart
+* logged in users can buy the items in their shopping cart
+* optional(?):
+  * repeat items added to the shopping cart are combined unless it is already bought
 
-----------------------------------------
+# 6. Search Items (08/16/2018, 1 day)
+* any user can search items by name (searches all product names for each word)
 
-- [ ] Bonus: Categories
-
-- [ ] Bonus: Favorites
+# 7. Production README (08/17/2018, 1 days)
