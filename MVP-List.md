@@ -9,23 +9,36 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 * Users can't use certain features without logging in (creating reviews, creating a shop)
 * Get nav bar complete
 
-# 3. Shop creation and edit (08/10/2018, 1 days)
-* !!! **This part is css heavy and I would only need the name in order to make the store. This part is mostly a form that asks for a language, country, currency, shop type, name, how you'll get paid, billing etc. With just the name, I could move onto item adding/editing/deletion/buying, so the rest can be added later as needed. Not having this would make adding it later complicated** !!!
-* Logged in users can create a shop
-* users can edit their own shop so long as the name isn't the same as another shop's
-* optional:
-  * Create a "timeline"-like form where each step is a point on the timeline
-  * users can view shops through the owner's or a worker's page (and item's page, which will be added later)
-  * You must add an item to the shop before the shop is actually created (searchable)
+------
 
-# 4. Item creation, editing, and removal (08/13(12)/2018, 2(3) day)
+pretend this isn't here
+
+<sub> 2.5 Shop creation and edit (08/10/2018, 1 days)
+
+* <sub> This part is css heavy and I would only need the name in order to make the store. This part is mostly a form that asks for a language, country, currency, shop type, name, how you'll get paid, billing etc. With just the name, I could move onto item adding/editing/deletion/buying, so the rest can be added later as needed. Not having this would make adding it later complicated
+
+* <sub> Logged in users can create a shop
+
+* <sub> users can edit their own shop so long as the name isn't the same as another shop's
+
+* <sub> optional:
+
+  * <sub> Create a "timeline"-like form where each step is a point on the timeline
+
+  * <sub> users can view shops through the owner's or a worker's page (and item's page, which will be added later)
+
+  * <sub> You must add an item to the shop before the shop is actually created (searchable)
+
+----------
+
+# 3. Item creation, editing, and removal (08/13(12)/2018, 2(3) day)
 * Shop owner/worker create a new item and edit/remove it
 
-# 5. Review creation, editing, and removal (08/14/2018, 2 day)
+# 4. Review creation, editing, and removal (08/14/2018, 2 day)
 * Logged in users can write one review per item, then edit or delete it afterwards
 * (?) users can only leave a review if they have bought the item
 
-# 6. Shopping cart (08/15/2018, 1 day)
+# 5. Shopping cart (08/15/2018, 1 day)
 * logged in users can add items to their shopping cart
 * logged in users can buy the items in their shopping cart
 * optional(?):
