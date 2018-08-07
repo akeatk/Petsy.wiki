@@ -31,7 +31,7 @@
 **reviews**|-|-
 ---|---|---
 `post`|`/api/items/:item_id/reviews`|post a review for an item
-`get`|`/api/items/:item_id/reviews`|gets all reviews for an item
+`get`|`/api/items/:item_id/reviews`|gets all reviews for an item and then reviews for shop
 `get`|`/api/shop/:shop_id/reviews`|gets all reviews for a shop
 `patch`|`/api/items/:item_id/reviews/:id`|edit review for an item
 
