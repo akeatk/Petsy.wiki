@@ -20,7 +20,7 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 # 4. Item creation, editing, and removal (08/13(12)/2018, 2(3) day)
 * Shop owner/worker create a new item and edit/remove it
 
-# 5. Review creation, editing, and removal (08/14/2018, 1 day)
+# 5. Review creation, editing, and removal (08/14/2018, 2 day)
 * Logged in users can write one review per item, then edit or delete it afterwards
 * (?) users can only leave a review if they have bought the item
 
