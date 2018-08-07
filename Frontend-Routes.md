@@ -1,51 +1,51 @@
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar`
     * (main component goes here)
-    * Footer
+    * `Footer`
 
 ------------------------
 
-* /
-  * ItemIndex
-    * ItemIndexItem
+* `/`
+  * `ItemIndex`
+    * `ItemIndexItem`
 
 ----------------------
 
-* /user/:user_id
-  * UserShow
+* `/user/:user_id`
+  * `UserShow`
 
 -------------------
 
-* /shop/:shop_id
-  * ShopShow
-  * ItemIndex
-    * ItemIndexItem
- * ReviewIndex
-   *ReviewIndexItems
+* `/shop/:shop_id`
+  * `ShopShow`
+  * `ItemIndex`
+    * `ItemIndexItem`
+ * `ReviewIndex`
+   * `ReviewIndexItems`
 
 ----------------------
 
-* /create_shop
-  * CreateShopComponent
-    * CreateItemComponent
+* `/create_shop`
+  * `CreateShopComponent`
+    * `CreateItemComponent`
 
 ---------------------
 
-* /item/:item_id
-  * ItemShow
-  * ShopComponent
-    * ItemIndex
-      * ItemIndexItem
-  * ReviewIndex
-    *ReviewIndexItem
+* `/item/:item_id`
+  * `ItemShow`
+  * `ShopComponent`
+    * `ItemIndex`
+      * `ItemIndexItem`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
 
 ----------------------
 
-* /create_item
-  * CreateItemComponent
+* `/create_item`
+  * `CreateItemComponent`
 
 ----------------------
-* /cart
-  * CartShow
-    * CartItem
+* `/cart`
+  * `CartShow`
+    * `CartItem`
