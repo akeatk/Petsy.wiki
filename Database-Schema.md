@@ -39,7 +39,7 @@
 `quantity`|integer|not null
 | `description` | text | not null |
 `score`|integer|not null|
-`num_scores`|integer|not null
+`num_scores`|float|not null
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
