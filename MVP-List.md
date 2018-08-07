@@ -22,6 +22,7 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 
 # 5. Review creation, editing, and removal (08/14/2018, 1 day)
 * Logged in users can write one review per item, then edit or delete it afterwards
+* (?) users can only leave a review if they have bought the item
 
 # 6. Shopping cart (08/15/2018, 1 day)
 * logged in users can add items to their shopping cart
