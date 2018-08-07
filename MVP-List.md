@@ -7,6 +7,7 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating reviews, creating a shop)
+* Get nav bar complete
 
 # 3. Shop creation and edit (08/10/2018, 1 days)
 * !!! **This part is css heavy and I would only need the name in order to make the store. This part is mostly a form that asks for a language, country, currency, shop type, name, how you'll get paid, billing etc. With just the name, I could move onto item adding/editing/deletion/buying, so the rest can be added later as needed. Not having this would make adding it later complicated** !!!
