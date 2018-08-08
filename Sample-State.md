@@ -21,13 +21,6 @@
         img_ids: [3,4,5]
       }
     },
-    shop: {
-      1:{
-        name:"shop1",
-        owner_id:2,
-        created_at: "~"
-      },
-    },
     reviews:{
       1:{
         user_id: 1,
@@ -40,7 +33,7 @@
         score:5
       }
     },
-    shopping_cart:{
+    cart_items:{
       13: {
         user_id:1,
         item_id: 2,
