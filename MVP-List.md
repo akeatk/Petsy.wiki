@@ -1,6 +1,3 @@
-MVP List
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
-
 # 1. Hosting on Heroku (08/07/2018)
 
 # 2. New account creation, login, and guest/demo login (08/09/2018, 3 days)
