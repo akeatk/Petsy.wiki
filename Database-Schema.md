@@ -13,27 +13,12 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-**`shops`**
-
-| Column name | data type | details |
-| ----------- | --------- | ------- |
-| `id` | integer | not null, primary key |
-| `name` | string | not null, unique, indexed |
-| `owner_id` | integer | not null, foreign key |
-`location`|string|
-`description`|string|
-`about`|text|
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-`owner_id` references `users`
-
 **`items`**
 
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `shop_id` | integer | not null, foreign key |
+| `seller_id` | integer | not null, foreign key |
 | `name` | string | not null |
 `price` | integer | not null
 `quantity`|integer|not null
@@ -43,7 +28,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`shop_id` references `shops`
+`seller_id` references `shops`
 
 **`cart_items`**
 
