@@ -7,29 +7,11 @@
 * Get nav bar complete
 
 ------
-https://github.com/akeatk/etsyclone/wiki/_new
-pretend this isn't here
-
-<sub> 2.5 Shop creation and edit (08/10/2018, 1 days)
-
-* <sub> This part is css heavy and I would only need the name in order to make the store. This part is mostly a form that asks for a language, country, currency, shop type, name, how you'll get paid, billing etc. With just the name, I could move onto item adding/editing/deletion/buying, so the rest can be added later as needed. Not having this would make adding it later complicated
-
-* <sub> Logged in users can create a shop
-
-* <sub> users can edit their own shop so long as the name isn't the same as another shop's
-
-* <sub> optional:
-
-  * <sub> Create a "timeline"-like form where each step is a point on the timeline
-
-  * <sub> users can view shops through the owner's or a worker's page (and item's page, which will be added later)
-
-  * <sub> You must add an item to the shop before the shop is actually created (searchable)
-
-----------
 
 # 3. Item creation, editing, and removal (08/13(12)/2018, 2(3) day)
-* Shop owner/worker create a new item and edit/remove it
+* user can create a new item and edit/remove it
+* Item show page
+* shows items on user page underneath info
 
 # 4. Review creation, editing, and removal (08/14/2018, 2 day)
 * Logged in users can write one review per item, then edit or delete it afterwards
