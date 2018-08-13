@@ -18,7 +18,7 @@
 | Column name | data type | details |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `seller_id` | integer | not null, foreign key |
+| `user_id` | integer | not null, foreign key |
 | `name` | string | not null |
 `price` | integer | not null
 `quantity`|integer|not null
